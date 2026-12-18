@@ -1,0 +1,1 @@
+Optional: put your own image files in this folder and update the image src/background URLs in index.html and style.css.

@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+    --navy: #1e00ff;
+    --navy-light: #1e00ff;
+    --gold: #000000;
+    --cream: #f6f4ef;
+    --white: #ffffff;
+    --ink: #172236;
+    --muted: #687386;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Space Mono', monospace; color: var(--ink); background: var(--cream); line-height: 1.7; }
+a { text-decoration: none; }
+
+.header {
+    min-height: 112px; padding: 22px 8%; display: flex; align-items: center;
+    gap: 24px; background: var(--navy); color: var(--white);
+}
+.logo, .footer-logo { color: var(--white); font-size: 30px; font-weight: 500; letter-spacing: 2px; }
+.logo span, .footer-logo span { color: var(--gold); }
+.header-text { border-left: 1px solid rgba(255,255,255,.25); padding-left: 24px; }
+.header h1 { font-family: 'Space Mono', monospace; font-size: 25px; font-weight: 600; line-height: 1.25; }
+.header p { color: #c5ccda; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; margin-top: 5px; }
+
+.navigation {
+    display: flex; justify-content: center; gap: 48px; padding: 17px 20px;
+    background: #fff; position: sticky; top: 0; z-index: 10; box-shadow: 0 5px 20px rgba(15,29,50,.06);
+}
+.navigation a { color: var(--navy); font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; transition: color .25s; }
+.navigation a:hover { color: #ad8547; }
+
+.home {
+    min-height: 590px; position: relative; display: flex; align-items: center; padding: 80px 10%;
+    color: white; background: linear-gradient(90deg, rgba(8,19,35,.88), rgba(8,19,35,.30)),
+    url('https://res.klook.com/image/upload/fl_lossy.progressive,w_1200,h_630,c_fill,q_85/SM_Mall_of_Asia_1_1_hingq1.png') center 48%/cover;
+}
+.home-content { max-width: 610px; position: relative; z-index: 1; }
+.eyebrow { color: var(--gold); font-size: 10px; font-weight: 700; letter-spacing: 3px; margin-bottom: 18px; }
+.home h2, .section h2 { font-family: 'Space Mono', monospace; font-size: clamp(42px, 6vw, 70px); line-height: 1.08; font-weight: 500; letter-spacing: -1.5px; }
+.home h2 span, .section h2 span { color: var(--gold); }
+.hero-description { max-width: 460px; color: #e0e5ec; font-size: 15px; margin: 22px 0 30px; }
+.primary-button { display: inline-flex; gap: 35px; align-items: center; padding: 14px 20px; background: var(--gold); color: var(--navy); font-size: 10px; font-weight: 700; letter-spacing: 1.5px; transition: .25s; }
+.primary-button:hover { background: white; transform: translateY(-3px); }
+.hero-note { position: absolute; right: 8%; bottom: 32px; color: white; font-size: 10px; letter-spacing: 2px; }
+.hero-note span { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); margin-right: 9px; }
+
+.intro-strip { display: grid; grid-template-columns: repeat(4,1fr); background: var(--navy-light); color: white; padding: 27px 10%; gap: 20px; }
+.intro-strip div { display: flex; align-items: center; gap: 13px; border-right: 1px solid rgba(255,255,255,.15); }
+.intro-strip div:last-child { border: 0; }
+.intro-strip strong { color: var(--gold); font-family: 'Space Mono',monospace; font-size: 24px; }
+.intro-strip span { font-size: 10px; letter-spacing: 1.4px; }
+
+.section { padding: 105px 10%; }
+.about { display: grid; grid-template-columns: .85fr 1.15fr; gap: 9%; background: var(--cream); }
+.section-heading h2, .gallery h2, .contact h2 { font-size: clamp(38px, 4.5vw, 56px); }
+.about-copy { padding-top: 7px; }
+.about-copy p { color: #5d6878; font-size: 14px; margin-bottom: 18px; }
+.about-copy p:first-child { color: #26354a; font-size: 16px; }
+
+.feature-image {
+    height: 390px; position: relative;
+    background: linear-gradient(0deg, rgba(8,19,35,.65), transparent 55%),
+    url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRqn8aRUSJbbzXVczPeqaRuW5qWexpeO4mkSLhfqiw9f8ms0h4D0Ac5rc&s=10') center 55%/cover;
+}
+.feature-caption { position: absolute; left: 10%; bottom: 35px; color: white; display: flex; flex-direction: column; }
+.feature-caption span { color: var(--gold); font-size: 10px; letter-spacing: 2px; }
+.feature-caption strong { font-family: 'Space Mono',monospace; font-size: 34px; font-weight: 500; }
+
+.gallery { background: #fff; }
+.gallery-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 42px; }
+.gallery-heading > p { max-width: 320px; color: var(--muted); font-size: 13px; }
+.gallery-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
+.gallery-card { overflow: hidden; background: var(--cream); transition: transform .3s, box-shadow .3s; }
+.gallery-card:hover { transform: translateY(-7px); box-shadow: 0 18px 35px rgba(16,29,50,.14); }
+.gallery-card img { display: block; width: 100%; height: 225px; object-fit: cover; transition: transform .5s; }
+.gallery-card:hover img { transform: scale(1.06); }
+.gallery-label { padding: 17px 19px 20px; }
+.gallery-label span { color: #a17e49; font-size: 9px; font-weight: 700; letter-spacing: 1.7px; }
+.gallery-label h3 { color: var(--navy); font-family: 'Space Mono',monospace; font-size: 21px; font-weight: 500; margin-top: 3px; }
+.photo-note { margin-top: 22px; color: #87909d; font-size: 10px; }
+
+.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; background: var(--navy); color: white; }
+.contact-info > p:not(.eyebrow) { color: #c4ccda; max-width: 390px; font-size: 14px; margin-top: 23px; }
+.contact-detail { margin-top: 45px; display: flex; flex-direction: column; gap: 5px; }
+.contact-detail span { color: var(--gold); font-size: 9px; letter-spacing: 2px; }
+.contact-detail strong { font-size: 13px; font-weight: 500; }
+.contact-form { display: flex; flex-direction: column; }
+.contact-form label { color: #e8ebf0; font-size: 11px; margin: 0 0 7px; }
+.contact-form input, .contact-form textarea { width: 100%; padding: 13px 14px; border: 1px solid #42516a; background: #172740; color: white; font: inherit; font-size: 13px; margin-bottom: 19px; outline: none; resize: vertical; }
+.contact-form input:focus, .contact-form textarea:focus { border-color: var(--gold); }
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: #8995a8; }
+.form-buttons { display: flex; gap: 12px; }
+.form-buttons button { border: 0; padding: 13px 18px; background: var(--gold); color: var(--navy); font-size: 10px; font-weight: 700; letter-spacing: 1px; cursor: pointer; transition: .2s; }
+.form-buttons button:hover { background: white; }
+.form-buttons .reset-button { background: transparent; color: white; border: 1px solid #68758a; }
+.form-note { color: #8e9bad; font-size: 10px; margin-top: 12px; }
+
+.footer { padding: 35px 10%; background: #0b1525; color: #c5ccda; display: flex; align-items: center; justify-content: space-between; gap: 25px; flex-wrap: wrap; }
+.footer-logo { font-size: 27px; }
+.student-details p, .copyright { font-size: 10px; line-height: 1.8; }
+.student-details strong { color: white; }
+
+@media (max-width: 760px) {
+    .header { padding: 20px 6%; }
+    .navigation { gap: 22px; }
+    .navigation a { font-size: 10px; letter-spacing: .8px; }
+    .home { min-height: 540px; padding: 65px 7%; }
+    .hero-note { left: 7%; right: auto; font-size: 9px; }
+    .intro-strip { grid-template-columns: repeat(2,1fr); padding: 25px 7%; }
+    .intro-strip div:nth-child(2) { border: 0; }
+    .section { padding: 75px 7%; }
+    .about, .contact { grid-template-columns: 1fr; gap: 35px; }
+    .gallery-heading { display: block; }
+    .gallery-heading > p { margin-top: 18px; }
+    .gallery-grid { grid-template-columns: repeat(2,1fr); gap: 14px; }
+    .gallery-card img { height: 170px; }
+    .feature-image { height: 300px; }
+    .footer { padding: 30px 7%; }
+}
+@media (max-width: 480px) {
+    .logo { font-size: 29px; }
+    .header h1 { font-size: 20px; }
+    .header p { font-size: 9px; letter-spacing: .7px; }
+    .navigation { gap: 15px; padding: 15px 8px; }
+    .navigation a { font-size: 9px; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .gallery-card img { height: 220px; }
+    .intro-strip span { font-size: 9px; }
+}
